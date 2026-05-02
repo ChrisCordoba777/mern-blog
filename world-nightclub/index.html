@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Nightclub | Charlotte, NC</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">WORLD</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#vip">VIP</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Get Tickets</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="laser-grid"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline">Charlotte's Premier Nightclub Experience</p>
+      <h1 class="hero-title">WORLD<br><span>NIGHTCLUB</span></h1>
+      <p class="hero-sub">Uptown Charlotte · Open Fri &amp; Sat · 10PM–3AM</p>
+      <div class="hero-buttons">
+        <a href="#events" class="btn btn-primary">Upcoming Events</a>
+        <a href="#vip" class="btn btn-outline">VIP Tables</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <div class="scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>FRIDAY NIGHTS &nbsp;·&nbsp; SATURDAY NIGHTS &nbsp;·&nbsp; LIVE DJS &nbsp;·&nbsp; VIP TABLES &nbsp;·&nbsp; BOTTLE SERVICE &nbsp;·&nbsp; UPTOWN CHARLOTTE &nbsp;·&nbsp; WORLD NIGHTCLUB &nbsp;·&nbsp; FRIDAY NIGHTS &nbsp;·&nbsp; SATURDAY NIGHTS &nbsp;·&nbsp; LIVE DJS &nbsp;·&nbsp; VIP TABLES &nbsp;·&nbsp; BOTTLE SERVICE &nbsp;·&nbsp; UPTOWN CHARLOTTE &nbsp;·&nbsp; WORLD NIGHTCLUB &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <div class="about-img-bg"></div>
+            <div class="about-img-overlay">
+              <p class="about-stat">EST.</p>
+              <p class="about-year">2015</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">About Us</span>
+          <h2>Charlotte's Most<br>Electric Night Out</h2>
+          <p>World Nightclub is Uptown Charlotte's premier destination for world-class DJs, high-energy dance floors, and an unmatched nightlife experience. Spanning three floors with multiple bars, a rooftop terrace, and state-of-the-art sound and lighting, we bring the best of the world to the Queen City.</p>
+          <p>Whether you're celebrating a birthday, impressing clients, or just looking for an unforgettable Friday night — World delivers.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Floors</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5</span>
+              <span class="stat-label">Bars</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2K+</span>
+              <span class="stat-label">Capacity</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">52</span>
+              <span class="stat-label">Events/Year</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events">
+    <div class="container">
+      <span class="section-label center">Upcoming</span>
+      <h2 class="section-title center">Events &amp; Shows</h2>
+      <div class="events-grid" id="eventsGrid">
+
+        <article class="event-card featured">
+          <div class="event-badge">Featured</div>
+          <div class="event-img" style="background: linear-gradient(135deg, #7b2fff, #ff2d78);">
+            <div class="event-img-text">DJ SNAKE</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">FRI · MAY 9</span>
+              <span class="event-genre">Electronic / EDM</span>
+            </div>
+            <h3>DJ Snake</h3>
+            <p>The global superstar brings his legendary set to Uptown Charlotte. Three floors, one night you won't forget.</p>
+            <div class="event-footer">
+              <span class="event-price">From $35</span>
+              <a href="#contact" class="btn btn-primary btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-img" style="background: linear-gradient(135deg, #ff6b35, #f72585);">
+            <div class="event-img-text">AFROBEATS</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">SAT · MAY 10</span>
+              <span class="event-genre">Afrobeats / Dancehall</span>
+            </div>
+            <h3>Afro World</h3>
+            <p>Charlotte's biggest Afrobeats night featuring top DJs spinning the hottest sounds from across the continent.</p>
+            <div class="event-footer">
+              <span class="event-price">From $20</span>
+              <a href="#contact" class="btn btn-outline btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-img" style="background: linear-gradient(135deg, #0f3460, #533483);">
+            <div class="event-img-text">HIP-HOP</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">FRI · MAY 16</span>
+              <span class="event-genre">Hip-Hop / R&amp;B</span>
+            </div>
+            <h3>Friday Flavor</h3>
+            <p>The hottest hip-hop and R&amp;B night in Charlotte. All the hits, all night long on the main floor.</p>
+            <div class="event-footer">
+              <span class="event-price">From $25</span>
+              <a href="#contact" class="btn btn-outline btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-img" style="background: linear-gradient(135deg, #ff2d78, #ff9a3c);">
+            <div class="event-img-text">LATIN</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">SAT · MAY 17</span>
+              <span class="event-genre">Latin / Reggaeton</span>
+            </div>
+            <h3>Latin Saturdays</h3>
+            <p>Salsa, reggaeton, bachata and more. Charlotte's premier Latin night with live performers and the city's best DJs.</p>
+            <div class="event-footer">
+              <span class="event-price">From $20</span>
+              <a href="#contact" class="btn btn-outline btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-img" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+            <div class="event-img-text">OPEN FORMAT</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">FRI · MAY 23</span>
+              <span class="event-genre">Open Format</span>
+            </div>
+            <h3>Memorial Weekend Kickoff</h3>
+            <p>Kick off Memorial Day weekend right. Open format hits spanning hip-hop, pop, EDM and everything in between.</p>
+            <div class="event-footer">
+              <span class="event-price">From $30</span>
+              <a href="#contact" class="btn btn-outline btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-img" style="background: linear-gradient(135deg, #2d6a4f, #74c69d);">
+            <div class="event-img-text">BRUNCH</div>
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-date">SUN · MAY 25</span>
+              <span class="event-genre">Day Party / Brunch</span>
+            </div>
+            <h3>World Day Party</h3>
+            <p>Memorial Day Sunday day party. Bottomless mimosas, live DJ, rooftop terrace open. 1PM–8PM.</p>
+            <div class="event-footer">
+              <span class="event-price">From $40</span>
+              <a href="#contact" class="btn btn-outline btn-sm">Buy Tickets</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <span class="section-label center">Memories</span>
+      <h2 class="section-title center">Inside World</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item g-tall" style="background: linear-gradient(145deg, #7b2fff 0%, #ff2d78 100%);">
+          <div class="gallery-overlay"><span>Main Floor</span></div>
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(145deg, #0f3460 0%, #533483 100%);">
+          <div class="gallery-overlay"><span>DJ Booth</span></div>
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(145deg, #ff2d78 0%, #ff9a3c 100%);">
+          <div class="gallery-overlay"><span>VIP Lounge</span></div>
+        </div>
+        <div class="gallery-item g-wide" style="background: linear-gradient(145deg, #1a1a2e 0%, #7b2fff 100%);">
+          <div class="gallery-overlay"><span>Rooftop Terrace</span></div>
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(145deg, #ff6b35 0%, #f72585 100%);">
+          <div class="gallery-overlay"><span>Bar Area</span></div>
+        </div>
+        <div class="gallery-item g-tall" style="background: linear-gradient(145deg, #2d6a4f 0%, #7b2fff 100%);">
+          <div class="gallery-overlay"><span>Light Show</span></div>
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(145deg, #533483 0%, #ff2d78 100%);">
+          <div class="gallery-overlay"><span>Dance Floor</span></div>
+        </div>
+        <div class="gallery-item" style="background: linear-gradient(145deg, #16213e 0%, #0f3460 100%);">
+          <div class="gallery-overlay"><span>Private Room</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIP -->
+  <section id="vip">
+    <div class="vip-bg">
+      <div class="vip-orb"></div>
+    </div>
+    <div class="container">
+      <span class="section-label center">Exclusive</span>
+      <h2 class="section-title center">VIP &amp; Bottle Service</h2>
+      <p class="section-desc center">Elevate your night with reserved seating, dedicated servers, and premium bottle packages.</p>
+      <div class="vip-grid">
+
+        <div class="vip-card">
+          <div class="vip-icon">&#9670;</div>
+          <h3>Silver Table</h3>
+          <div class="vip-price">$300 <span>min. spend</span></div>
+          <ul class="vip-perks">
+            <li>Reserved seating for up to 6</li>
+            <li>2 premium bottle selections</li>
+            <li>Dedicated cocktail server</li>
+            <li>Priority entry</li>
+            <li>Mixers &amp; ice included</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Reserve Now</a>
+        </div>
+
+        <div class="vip-card featured-vip">
+          <div class="vip-badge">Most Popular</div>
+          <div class="vip-icon gold">&#9670;</div>
+          <h3>Gold Table</h3>
+          <div class="vip-price gold">$600 <span>min. spend</span></div>
+          <ul class="vip-perks">
+            <li>Premium seating for up to 10</li>
+            <li>4 premium bottle selections</li>
+            <li>Dedicated VIP host</li>
+            <li>Front-of-line entry for all guests</li>
+            <li>Sparkler presentation</li>
+            <li>Mixers, ice &amp; fruit included</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Reserve Now</a>
+        </div>
+
+        <div class="vip-card">
+          <div class="vip-icon platinum">&#9670;</div>
+          <h3>Platinum Suite</h3>
+          <div class="vip-price platinum">$1,500 <span>min. spend</span></div>
+          <ul class="vip-perks">
+            <li>Private suite for up to 20</li>
+            <li>Unlimited premium bottles</li>
+            <li>Personal VIP concierge</li>
+            <li>Backstage &amp; DJ meet &amp; greet</li>
+            <li>Custom sparkler show</li>
+            <li>Personalized experience</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Reserve Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label">Find Us</span>
+          <h2>Get In Touch</h2>
+          <div class="info-block">
+            <div class="info-icon">&#9679;</div>
+            <div>
+              <strong>Address</strong>
+              <p>210 E Trade St<br>Charlotte, NC 28202</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">&#9679;</div>
+            <div>
+              <strong>Hours</strong>
+              <p>Friday: 10PM – 3AM<br>Saturday: 10PM – 3AM<br>Special Events: See Calendar</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">&#9679;</div>
+            <div>
+              <strong>Reservations &amp; Info</strong>
+              <p><a href="mailto:vip@worldnightclub.com">vip@worldnightclub.com</a><br>
+              <a href="tel:+17045550199">(704) 555-0199</a></p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="Twitter/X">X</a>
+            <a href="#" class="social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="social-link" aria-label="TikTok">TT</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="First name" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Last name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic</option>
+                <option value="tickets">Ticket Purchase</option>
+                <option value="vip">VIP / Bottle Service</option>
+                <option value="birthday">Birthday Package</option>
+                <option value="private">Private Events</option>
+                <option value="other">General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your request..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div id="formSuccess" class="form-success" hidden>
+              Your message has been sent! We'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">WORLD</a>
+          <p>Charlotte's Premier Nightclub Experience<br>Uptown Charlotte, NC</p>
+        </div>
+        <div class="footer-links-col">
+          <strong>Navigate</strong>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#vip">VIP</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <strong>Info</strong>
+          <ul>
+            <li><a href="#">Dress Code</a></li>
+            <li><a href="#">Age Policy</a></li>
+            <li><a href="#">Parking</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <strong>Stay in the Loop</strong>
+          <p>Get event alerts, promos &amp; guest list access.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 World Nightclub · Charlotte, NC · All Rights Reserved</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
